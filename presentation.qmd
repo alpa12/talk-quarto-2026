@@ -1,0 +1,191 @@
+---
+format:
+  clean-revealjs:
+    output-file: presentation-slides.html
+  html: default
+  pptx: default
+  docx: default
+  pdf: default
+
+title-slide-attributes: 
+  data-notes: |
+    Je veux commencer en vous expliquant exactement pourquoi vous devriez m'écouter aujourd'hui. À l'origine, j'avais l'intention de faire une présentation technique sur les tips and tricks pour améliorer la maîtrise et la compréhension de Quarto des personnes qui l'utilisent déjà. Et justement, je me rends compte que c'est le mauvais point de départ.
+
+    Donc ma présentation s'adresse plutôt à ceux qui ne connaissent pas Quarto, ou qui hésitent à l'utiliser. Ma présentation va uniquement porter sur les avantages à utiliser Quarto, les situations où cet outil brille, et les situations où il est moins utile. Mon objectif ultime aujourd'hui est simple et SMART : je vise à ce qu'une personne vienne me parler après ma présentation et me dise : "Je pense que Quarto est un bon outil pour le projet sur lequel je travaille, peux-tu m'aider à l'utiliser." Si j'intéresse une personne à vouloir apprendre à utiliser ce nouveau langage, je vais être content.
+
+    [clic]
+
+    Je vais donc vous donner aujourd'hui 1001 raisons d'utiliser Quarto. Ou, parce que c'est une question plus fréquente, pourquoi faire simple quand on peut faire compliqué, avec Quarto.
+
+    Et avant de parler de pourquoi vous devriez utiliser Quarto, je vais vous raconter le plus grand projet que j'ai fait avec Quarto.
+
+filters:
+  - cascade
+---
+
+
+## {.center .nostretch}
+
+![](assets/ulaval.svg){fig-alt="Logo de l’Université Laval" fig-align="center" width="60%"}
+
+
+::: {.notes}
+Comme plusieurs le savent, je suis chargé de cours à l'École d'Actuariat de l'Université Laval. J'enseigne le cours Tarification en assurance IARD depuis maintenant 6 ans. J'ai utilisé les notes de cours qui avaient été préparées par Stéphanie Carrier, qui donnait le cours avant moi, mais depuis deux ans, je voyais un problème qui empirait d'année en année.
+:::
+
+## ACT-4105 Tarification en assurance IARD
+
+![](assets/note-cours-2010.png){fig-alt="Notes de cours de 2020, affichant des polices vendues en 2010" height="500" fig-align="center"}
+
+---
+
+![](assets/note-cours-2010-encercle.png){fig-alt="Notes de cours de 2020, affichant des polices vendues en 2010, encerclées" height="500" fig-align="center"}
+
+::: {.notes}
+Mon cours est donné en 2026. Je ne peux pas me permettre de parler de polices vendues en 2010 dans mes notes et dans mes exercices. J'espère pouvoir donner le cours encore plusieurs années, donc, geek que je suis, ça a été une motivation suffisante pour refaire tout le contenu de mon cours (notes, exercices, travaux pratiques et examens) avec Quarto. Je suis assez fier du résultat final, que voici :
+:::
+
+##
+
+[![](assets/site-act-4105.png){height="500"}](https://alexandreparent-act-4105.share.connect.posit.cloud/)
+
+::: {.notes}
+*Démo du site*
+
+Faits saillants :
+
+- Années dynamiques
+- Éviter de dupliquer les versions à chaque année
+- Beaucoup plus facile de réviser toutes les slides
+- Plus beau, style centralisé
+- Nouvelles fonctionnalités
+  - Site web qui centralise
+  - Slides et exercices en html, qui permet de nouvelles fonctionnalités
+  - Génération des travaux et examens en pdf
+:::
+
+# Chez Promutuel
+
+::: {.notes}
+Je sais bien que ce que je viens de montrer, ce n'est pas le cas d'usage le plus évident dans un contexte professionnel.
+Et donc, je vais utiliser le temps qu'il me reste pour montrer plus concrètement les avantages de Quarto dans un travail analytique, et aussi les situations où, à mon avis, ça ne vaut pas la peine de l'utiliser.
+:::
+
+## Plusieurs formats disponibles
+
+[![](assets/quarto-formats.svg){fig-alt="Schéma des formats disponibles avec Quarto"}](index.qmd)
+
+::: {.notes}
+Une première chose que j'adore avec Quarto, c'est qu'on doit apprendre une seule syntaxe pour nous permettre de créer presque tous les formats possibles.
+
+On peut générer : 
+
+- Documents textuels (Word, PDF, html)
+- Présentations (PowerPoint, revealjs)
+- Sites web
+- Tableaux de bord
+- Livres
+
+D'ailleurs, la présentation qu'on regarde en ce moment est un PowerPoint généré par Quarto! Mais si on préférait, on pourrait voir le même contenu dans les autres formats.
+
+**Démo**
+:::
+
+
+## Avantages du code
+
+:::: {.columns .fragment}
+
+::: {.column width="50%"}
+### Excel {.center}
+
+![](assets/excel-donnees-et-graphique-tarification-auto.png){width="90%"}
+:::
+
+::: {.column width="50%"}
+### R {.center}
+
+```{r}
+#| echo: false
+tarifs <- data.frame(
+  age = rep(c("16–24", "25–34", "35–54", "55+"), 3),
+  annee = rep(c("2023", "2024", "2025"), each = 4),
+  taux = c(64, 59, 54, 60, 66, 57, 58, 56, 62, 61, 55, 59)
+)
+```
+
+
+```{r}
+#| echo: true
+#| warning: false
+#| message: false
+#| code-overflow: wrap
+#| fig-width: 6
+#| fig-height: 3
+#| fig-alt: "Ratio sinistres sur primes de 2023 à 2025 : les groupes d'âge suivent des trajectoires variables entre 54 et 66 %."
+library(ggplot2)
+
+ggplot(tarifs, aes(x = annee, y = taux, color = age, group = age)) +
+  geom_line(linewidth = 0.4) +
+  geom_point() +
+  labs(x = "Année", y = "Taux de sinistres (%)", color = "Groupe d'âge") +
+  theme_minimal()
+```
+:::
+
+::::
+
+
+::: {.notes}
+
+Avec Quarto, c'est du code qui génère les différents documents. On obtient donc tous les avantages de la programmation. Pour simplifier, on pourrait dire que c'est comme utiliser R plutôt qu'Excel pour faire un graphique.
+:::
+
+## Quels sont les avantages d'utiliser du code?
+
+{{< include includes/reponses-code.html >}}
+
+::: {.notes}
+- Versionage avec Git
+  - Suivi des modifications
+  - Révision par les pairs
+  - Évite le copier-coller
+- Reproductibilité & standardisation
+- Automatisation possible
+- Gratuit et open source
+:::
+
+## Utiliser des données réelles, graphiques, écrire du code.
+
+## Vous avez notre support!!!
+
+
+## Options de déploiement
+
+- Posit Connect
+- Confluence
+- Téléchargement
+
+
+# Cas d'utilisation concret
+
+## Quarto est idéal pour...
+
+- Des analyses répétitives
+
+
+
+# Bonus
+
+## Quarto 2 et Quarto Hub à venir
+
+<https://public-preview.quarto-hub.com/>
+
+## Autres références utiles
+
+Apprendre Quarto : https://posit-conf-2025.github.io/quarto-brand/
+
+Practical Quarto : https://posit-conf-2026.github.io/practical-quarto/
+
+Présentations supplémentaires sur Extensions et Cache et Freeze
+

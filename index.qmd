@@ -1,0 +1,13 @@
+---
+title: "Pourquoi Quarto ?"
+---
+
+Une introduction à Quarto et à ses possibilités.
+
+Consulter la présentation dans le format de votre choix :
+
+- [Présentation interactive (revealjs)](presentation-slides.html)
+- [Page Web (HTML)](presentation.html)
+- [PowerPoint](presentation.pptx)
+- [Word](presentation.docx)
+- [PDF](presentation.pdf)

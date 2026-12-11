@@ -1,0 +1,21 @@
+title: 1001 raisons d'utiliser Quarto
+subtitle: Ou pourquoi faire simple quand on peut faire compliqué?
+author: Alexandre Parent
+
+project:
+  type: website
+  render:
+    - "*.qmd"
+
+website:
+  title: "Pourquoi Quarto?"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Accueil
+
+lang: fr
+
+format:
+  html:
+    theme: cosmo

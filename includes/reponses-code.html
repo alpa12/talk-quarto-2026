@@ -1,0 +1,82 @@
+<ul id="reponses-code" aria-label="Réponses"></ul>
+
+<input
+  id="saisie-code"
+  type="text"
+  aria-label="Ajouter ou modifier une réponse"
+  placeholder="Ajouter une réponse..."
+  autocomplete="off"
+  style="width: 95%; font-size: inherit; padding: 12px; border: 1px solid #aaa; border-radius: 6px; font-family: inherit;"
+>
+
+<script>
+(() => {
+  const input = document.getElementById("saisie-code");
+  const liste = document.getElementById("reponses-code");
+  let reponseEnModification = null;
+
+  function annulerModification() {
+    reponseEnModification = null;
+    input.value = "";
+    input.placeholder = "Ajouter une réponse...";
+  }
+
+  function ajouterReponse(texte) {
+    const li = document.createElement("li");
+    const contenu = document.createElement("span");
+    const modifier = document.createElement("button");
+    const retirer = document.createElement("button");
+
+    contenu.textContent = texte;
+    modifier.type = "button";
+    modifier.textContent = "✏️";
+    modifier.setAttribute("aria-label", `Modifier : ${texte}`);
+    retirer.type = "button";
+    retirer.textContent = "❌";
+    retirer.setAttribute("aria-label", `Retirer : ${texte}`);
+
+    modifier.addEventListener("click", () => {
+      reponseEnModification = li;
+      input.value = contenu.textContent;
+      input.placeholder = "Modifier la réponse...";
+      input.focus();
+      input.select();
+    });
+
+    retirer.addEventListener("click", () => {
+      if (reponseEnModification === li) annulerModification();
+      li.remove();
+      input.focus();
+    });
+
+    li.append(contenu, document.createTextNode(" "), modifier, document.createTextNode(" "), retirer);
+    liste.appendChild(li);
+  }
+
+  input.addEventListener("keydown", (event) => {
+    event.stopPropagation();
+
+    if (event.key === "Enter") {
+      event.preventDefault();
+      const texte = input.value.trim();
+      if (!texte) return;
+
+      if (reponseEnModification) {
+        const [contenu, modifier, retirer] = reponseEnModification.children;
+        contenu.textContent = texte;
+        modifier.setAttribute("aria-label", `Modifier : ${texte}`);
+        retirer.setAttribute("aria-label", `Retirer : ${texte}`);
+      } else {
+        ajouterReponse(texte);
+      }
+      annulerModification();
+    } else if (event.key === "Escape") {
+      if (reponseEnModification) annulerModification();
+      input.blur();
+    }
+  });
+
+  input.addEventListener("keypress", (event) => event.stopPropagation());
+  liste.addEventListener("keydown", (event) => event.stopPropagation());
+})();
+</script>
