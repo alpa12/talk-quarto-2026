@@ -1,9 +1,11 @@
 ---
+title: Introduction à Quarto
 format:
   clean-revealjs:
     output-file: presentation-slides.html
   html: default
-  pptx: default
+  pptx:
+    slide-level: 2
   docx: default
   pdf: default
 
@@ -23,6 +25,17 @@ filters:
   - cascade
 ---
 
+::: {.content-visible when-format="revealjs"}
+## {#duplicate-title}
+
+duplicate-title-placeholder
+:::
+
+::: {.content-visible when-format="pptx"}
+## {#duplicate-title-pptx}
+
+duplicate-title-placeholder
+:::
 
 ## {.center .nostretch}
 
@@ -42,7 +55,11 @@ Comme plusieurs le savent, je suis chargé de cours à l'École d'Actuariat de l
 ![](assets/note-cours-2010-encercle.png){fig-alt="Notes de cours de 2020, affichant des polices vendues en 2010, encerclées" height="500" fig-align="center"}
 
 ::: {.notes}
-Mon cours est donné en 2026. Je ne peux pas me permettre de parler de polices vendues en 2010 dans mes notes et dans mes exercices. J'espère pouvoir donner le cours encore plusieurs années, donc, geek que je suis, ça a été une motivation suffisante pour refaire tout le contenu de mon cours (notes, exercices, travaux pratiques et examens) avec Quarto. Je suis assez fier du résultat final, que voici :
+Mon cours est donné en 2026. Je ne peux pas me permettre de parler de polices vendues en 2010 dans mes notes et dans mes exercices. J'espère pouvoir donner le cours encore plusieurs années, donc, geek que je suis, ça a été une motivation suffisante pour refaire tout le contenu de mon cours (notes, exercices, travaux pratiques et examens) avec Quarto.
+
+C'est donc un bon cas d'exemple d'utilisation de Quarto : Programmer un rapport pour mettre des valeurs à jour automatiquement et éviter les erreurs lorsqu'on fait des changements. Sans Quarto, j'aurais dû faire des changements manuellement dans 32 fichiers différents (16 chapitres, notes et exercices). Maintenant, toutes les dates de mon cours sont calculées relativement à un paramètre, l'année en cours.
+
+Quarto m'a aussi permis de faire plusieurs autres choses. Ce n'est pas nécessairement le meilleur exemple de ce qu'on va faire au travail, mais je vous le montre parce que ça donne une bonne idée de la versatilité de l'outil.
 :::
 
 ##
@@ -51,6 +68,8 @@ Mon cours est donné en 2026. Je ne peux pas me permettre de parler de polices v
 
 ::: {.notes}
 *Démo du site*
+
+Définition de Quarto : Système de publication technique et scientifique open-source
 
 Faits saillants :
 
@@ -66,12 +85,16 @@ Faits saillants :
 
 # Chez Promutuel
 
+TODO : Faiblesses de Quarto
+
 ::: {.notes}
 Je sais bien que ce que je viens de montrer, ce n'est pas le cas d'usage le plus évident dans un contexte professionnel.
 Et donc, je vais utiliser le temps qu'il me reste pour montrer plus concrètement les avantages de Quarto dans un travail analytique, et aussi les situations où, à mon avis, ça ne vaut pas la peine de l'utiliser.
 :::
 
 ## Plusieurs formats disponibles
+
+★ **Sites web** — sujet à approfondir ensemble
 
 [![](assets/quarto-formats.svg){fig-alt="Schéma des formats disponibles avec Quarto"}](index.qmd)
 
@@ -92,7 +115,7 @@ D'ailleurs, la présentation qu'on regarde en ce moment est un PowerPoint géné
 :::
 
 
-## Avantages du code
+## Axé sur le code
 
 :::: {.columns .fragment}
 
@@ -137,7 +160,6 @@ ggplot(tarifs, aes(x = annee, y = taux, color = age, group = age)) +
 
 
 ::: {.notes}
-
 Avec Quarto, c'est du code qui génère les différents documents. On obtient donc tous les avantages de la programmation. Pour simplifier, on pourrait dire que c'est comme utiliser R plutôt qu'Excel pour faire un graphique.
 :::
 
@@ -155,9 +177,26 @@ Avec Quarto, c'est du code qui génère les différents documents. On obtient do
 - Gratuit et open source
 :::
 
+# Quarto ou pas Quarto?
+
+## Documentation de projet
+
+## Présentation non technique
+
+## Rapports récurrents
+
+## Présentation technique avec du code
+
+## Document confidentiel
+
+
+
+<!-- 
+Autres raisons : 
+
 ## Utiliser des données réelles, graphiques, écrire du code.
 
-## Vous avez notre support!!!
+## Vous avez notre support!!! -->
 
 
 ## Options de déploiement
@@ -175,13 +214,9 @@ Avec Quarto, c'est du code qui génère les différents documents. On obtient do
 
 
 
-# Bonus
+## Où commencer?
 
-## Quarto 2 et Quarto Hub à venir
-
-<https://public-preview.quarto-hub.com/>
-
-## Autres références utiles
+Documentation officielle de Quarto : <https://quarto.org/docs/get-started/hello/rstudio.html>
 
 Apprendre Quarto : https://posit-conf-2025.github.io/quarto-brand/
 
@@ -189,3 +224,8 @@ Practical Quarto : https://posit-conf-2026.github.io/practical-quarto/
 
 Présentations supplémentaires sur Extensions et Cache et Freeze
 
+# Bonus
+
+## Quarto 2 et Quarto Hub à venir
+
+<https://public-preview.quarto-hub.com/>

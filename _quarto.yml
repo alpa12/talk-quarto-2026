@@ -4,6 +4,7 @@ author: Alexandre Parent
 
 project:
   type: website
+  post-render: scripts/duplicate-title.py
   render:
     - "*.qmd"
 
