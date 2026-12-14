@@ -1,0 +1,70 @@
+.reveal .question-cas { font-size: 1.45em; line-height: 1.2; }
+.reveal .verdict { color: #107895; font-size: 1.25em; font-weight: 600; }
+.reveal .comparaison-code pre { font-size: .45em; }
+
+/* Séquence adaptée de Charlotte Wickham, slides.scss. */
+.reveal .wickham .terminal {
+  font-family: var(--r-code-font);
+  background: #1e293b;
+  color: #f5f7fa;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 1em;
+  white-space: nowrap;
+}
+.reveal .wickham .terminal p { margin: 0; }
+.reveal .wickham .terminal.big { font-size: 1.05em; }
+.reveal .wickham .terminal code { color: #f5f7fa; white-space: nowrap; }
+.reveal .wickham .terminal .argument-wickham code { color: #ffb77c; }
+.reveal .wickham .format-wickham { color: #b2672d; }
+.reveal .wickham .big { font-size: 1.5em; }
+.reveal .wickham .scroll-box { height: 365px; text-align: center; }
+.reveal .wickham .scroll-box p { margin: 0; }
+.reveal .wickham .scroll-box img { width: auto; height: 365px; max-width: 100%; max-height: 100%; object-fit: contain; }
+.reveal .wickham .border { border: 2px solid #ccc; }
+.reveal .wickham .tight { padding: 0; margin: 0; }
+.reveal .wickham .apercus-formats { align-items: flex-start; margin-top: .35em; }
+.reveal .wickham .apercus-formats p { margin: 0 0 .25em; font-size: .8em; }
+.reveal .wickham .apercus-formats pre { width: 100%; margin: 0; font-size: .42em; }
+.reveal .wickham .apercus-formats pre code { max-height: 365px; }
+.reveal .wickham .apercus-formats img { width: 100%; max-height: 365px; object-fit: contain; object-position: top; }
+/* Captures de la séquence sur les autres livrables. */
+.reveal .transition-word { text-align: center; }
+.reveal .wickham-visuel > p { text-align: center; margin: .5em 0 0; }
+.reveal .wickham-visuel img.border {
+  border: 2px solid #ccc;
+  max-width: 100%;
+  max-height: 510px;
+  object-fit: contain;
+}
+.reveal .wickham-visuel .credit-livre { font-size: .4em; text-align: center; }
+.reveal .wickham-visuel .credit-livre p { margin: .25em 0 0; }
+
+/* Deux diapositives adaptées du US Fish and Wildlife Service. */
+.reveal .usfws-quarto .columns { align-items: center; }
+.reveal .usfws-quarto .column:first-child { font-size: .75em; line-height: 1.25; }
+.reveal .usfws-quarto .column:first-child > .fragment { margin: 1.2em 0; }
+.reveal .usfws-quarto .column:first-child p { margin: 0; }
+.reveal .usfws-quarto img.icone-usfws {
+  width: 1em;
+  height: 1em;
+  margin: 0 .12em 0 0;
+  vertical-align: -.1em;
+}
+.reveal .usfws-quarto .r-stack { width: 100%; height: 480px; }
+.reveal .usfws-quarto .r-stack > .fragment { width: 100%; }
+.reveal .usfws-quarto .r-stack img { max-width: 100%; max-height: 470px; object-fit: contain; }
+.reveal .usfws-quarto .r-stack p { margin: 0; text-align: center; }
+.reveal .usfws-quarto .exemple-interactif-usfws { width: 100%; text-align: center; }
+.reveal .usfws-quarto iframe { width: 100%; height: 510px; border: 1px solid #ccc; background: white; }
+.reveal .usfws-quarto .exemple-interactif-usfws a { display: block; font-size: .45em; }
+.reveal .usfws-quarto .credit-usfws { position: absolute; left: 0; bottom: 0; font-size: .4em; }
+.reveal .usfws-quarto .credit-usfws p { margin: 0; }
+
+/* Arbres de décision : privilégier la lisibilité en projection. */
+.reveal .arbre-decision > p { text-align: center; margin: 0; }
+.reveal .arbre-decision img { width: auto; max-width: 100%; max-height: 590px; object-fit: contain; }
+.reveal .wickham .attribution-wickham, .reveal .wickham .note-typst { font-size: .38em; }
+.reveal .wickham-visuel img.border { max-width: 99%; }
+.reveal .usfws-quarto .r-stack { width: 98%; }
+.reveal .wickham .scroll-box, .reveal .wickham .scroll-box img { height: 325px; }

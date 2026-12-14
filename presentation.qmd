@@ -1,8 +1,10 @@
 ---
 title: Introduction à Quarto
+date: 2026-12-15
 format:
   clean-revealjs:
     output-file: presentation-slides.html
+    css: assets/presentation.css
   html: default
   pptx:
     slide-level: 2
@@ -13,13 +15,13 @@ title-slide-attributes:
   data-notes: |
     Je veux commencer en vous expliquant exactement pourquoi vous devriez m'écouter aujourd'hui. À l'origine, j'avais l'intention de faire une présentation technique sur les tips and tricks pour améliorer la maîtrise et la compréhension de Quarto des personnes qui l'utilisent déjà. Et justement, je me rends compte que c'est le mauvais point de départ.
 
-    Donc ma présentation s'adresse plutôt à ceux qui ne connaissent pas Quarto, ou qui hésitent à l'utiliser. Ma présentation va uniquement porter sur les avantages à utiliser Quarto, les situations où cet outil brille, et les situations où il est moins utile. Mon objectif ultime aujourd'hui est simple et SMART : je vise à ce qu'une personne vienne me parler après ma présentation et me dise : "Je pense que Quarto est un bon outil pour le projet sur lequel je travaille, peux-tu m'aider à l'utiliser." Si j'intéresse une personne à vouloir apprendre à utiliser ce nouveau langage, je vais être content.
+    Donc ma présentation s'adresse plutôt à ceux qui ne connaissent pas Quarto, ou qui hésitent à l'utiliser. Ma présentation va uniquement porter sur les avantages à utiliser Quarto, les situations où cet outil brille, et les situations où il est moins utile. Mon objectif ultime aujourd'hui est simple et SMART : je vise à ce qu'une personne vienne me parler après ma présentation et me dise : "Je pense que Quarto est un bon outil pour le projet sur lequel je travaille, peux-tu m'aider à l'utiliser." Si j'intéresse une personne à vouloir apprendre à utiliser ce nouvel outil, je vais être content.
 
     [clic]
 
     Je vais donc vous donner aujourd'hui 1001 raisons d'utiliser Quarto. Ou, parce que c'est une question plus fréquente, pourquoi faire simple quand on peut faire compliqué, avec Quarto.
 
-    Et avant de parler de pourquoi vous devriez utiliser Quarto, je vais vous raconter le plus grand projet que j'ai fait avec Quarto.
+    Et avant de parler de pourquoi vous devriez utiliser Quarto, je vais vous parler de mon expérience avec cet outil.
 
 filters:
   - cascade
@@ -35,7 +37,277 @@ duplicate-title-placeholder
 ## {#duplicate-title-pptx}
 
 duplicate-title-placeholder
+
+<!-- Notes du titre PowerPoint : garder synchronisées avec data-notes ci-dessus. -->
+::: {.notes}
+Je veux commencer en vous expliquant exactement pourquoi vous devriez m'écouter aujourd'hui. À l'origine, j'avais l'intention de faire une présentation technique sur les tips and tricks pour améliorer la maîtrise et la compréhension de Quarto des personnes qui l'utilisent déjà. Et justement, je me rends compte que c'est le mauvais point de départ.
+
+Donc ma présentation s'adresse plutôt à ceux qui ne connaissent pas Quarto, ou qui hésitent à l'utiliser. Ma présentation va uniquement porter sur les avantages à utiliser Quarto, les situations où cet outil brille, et les situations où il est moins utile. Mon objectif ultime aujourd'hui est simple et SMART : je vise à ce qu'une personne vienne me parler après ma présentation et me dise : "Je pense que Quarto est un bon outil pour le projet sur lequel je travaille, peux-tu m'aider à l'utiliser." Si j'intéresse une personne à vouloir apprendre à utiliser ce nouvel outil, je vais être content.
+
+[clic]
+
+Je vais donc vous donner aujourd'hui 1001 raisons d'utiliser Quarto. Ou, parce que c'est une question plus fréquente, pourquoi faire simple quand on peut faire compliqué, avec Quarto.
+
+Et avant de parler de pourquoi vous devriez utiliser Quarto, je vais vous parler de mon expérience avec cet outil.
 :::
+:::
+
+# Mon histoire
+
+TODO : Logo de data science
+
+::: {.notes}
+- TODO : ajouter mon expérience professionnelle, sans inventer de contexte.
+- TODO : ajouter les captures d’écran et préparer la démonstration correspondante.
+- TODO : rédiger mes notes pour cette expérience.
+- Si l’exemple professionnel n’est pas prêt, utiliser la séquence ACT-4105 en bonus.
+:::
+
+## Introduction à Quarto
+
+> Quarto, c'est un système de publication scientifique et technique open source.
+
+::: {.notes}
+- Définition traduite de la présentation officielle de Quarto : https://quarto.org/.
+- On combine texte, code et résultats pour produire des documents.
+- Quarto est gratuit et open source; il prend en charge plusieurs langages, notamment R et Python.
+:::
+
+# 3 raisons d'utiliser Quarto
+
+## 1. Plusieurs formats
+
+![](assets/how-quarto-works-schema.png){fig-alt="Schéma du fonctionnement de rendu Quarto." width="90%"}
+
+<!-- ![](assets/quarto-formats.svg){fig-alt="Un fichier source Quarto peut produire plusieurs formats de documents et de présentations." width="90%"} -->
+
+::: {.notes}
+- Une même source peut produire plusieurs types de livrables.
+- Utiliser les liens de la diapositive suivante pour montrer les versions de cette présentation.
+:::
+
+---
+
+### PDF
+
+TODO
+
+---
+
+### MS Word (.docx)
+
+TODO
+
+---
+
+### HTML
+
+TODO
+
+---
+
+### MS PowerPoint (.pptx)
+
+TODO
+
+---
+
+### Reveal.js
+
+TODO
+
+---
+
+### Site web
+
+TODO
+
+---
+
+### Tableau de bord
+
+TODO
+
+---
+
+### Livre
+
+TODO
+
+
+
+
+## {.center .nostretch}
+
+![](assets/word-pptx-vs-quarto.png){fig-alt="Word et PowerPoint vs Quarto." width="90%"}
+
+::: {.notes}
+Donc, Quarto est un outil qui permet de produire plusieurs types de documents. Dans notre travail, ça permet surtout de remplacer Word et PowerPoint pour la rédaction de rapports ou de présentations. 
+:::
+
+## {.center .nostretch}
+
+![](assets/excel-vs-r.png){fig-alt="Excel vs R." width="90%"}
+
+::: {.notes}
+On a déjà réfléchi à cette opposition-là, quand on choisit d'utiliser R plutôt qu'Excel pour consommer des données et produire des graphiques.
+:::
+
+<!-- :::: {.columns .fragment}
+
+::: {.column width="50%"}
+### Excel {.center}
+
+![](assets/excel-donnees-et-graphique-tarification-auto.png){width="90%"}
+:::
+
+::: {.column width="50%"}
+### R {.center}
+
+```{r}
+#| echo: false
+tarifs <- data.frame(
+  age = rep(c("16-24", "25-34", "35-54", "55+"), 3),
+  annee = rep(c("2023", "2024", "2025"), each = 4),
+  taux = c(64, 59, 54, 60, 66, 57, 58, 56, 62, 61, 55, 59)
+)
+couleurs <- c("#156082", "#e97132", "#196b24", "#0f9ed5")
+```
+
+
+```{r}
+#| echo: true
+#| warning: false
+#| message: false
+#| code-overflow: wrap
+#| fig-width: 6
+#| fig-height: 3
+#| fig-alt: "Ratio sinistres sur primes de 2023 à 2025 : les groupes d'âge suivent des trajectoires variables entre 54 et 66 %."
+library(ggplot2)
+
+ggplot(tarifs, aes(annee, taux,
+                   colour = age, group = age)) +
+  geom_line(linewidth = 0.4) +
+  geom_point() +
+  scale_colour_manual(values = couleurs) +
+  labs(x = "Année",
+       y = "Taux de sinistres (%)",
+       colour = "Groupe d'âge") +
+  theme_minimal()
+```
+:::
+
+:::: -->
+
+
+---
+
+## Quelles sont les raisons d'utiliser R plutôt qu'Excel?
+
+::: {.content-visible when-format="html:js"}
+{{< include includes/reponses-code.html >}}
+:::
+
+::: {.content-visible unless-format="html:js"}
+Les réponses sont recueillies pendant la présentation.
+:::
+
+::: {.notes}
+Et donc j'aimerais faire participer la communauté. Pourquoi 
+
+
+- Paramétrer des rapports ou les regénérer régulièrement
+- Partager notre code
+- Mise à jour automatique
+- Gestion de versions avec Git
+  - Suivi des modifications
+  - Révision par les pairs
+- Reproductibilité
+- Standardisation
+- Automatisation
+
+
+
+- Les bénéfices du code s’appliquent aussi à la production des livrables : reproductibilité, standardisation, automatisation et réutilisation.
+- Les paramètres facilitent la production de versions; Git facilite le suivi, la traçabilité et la révision par les pairs.
+- Un même modèle réduit le copier-coller et les erreurs manuelles et facilite la maintenance.
+:::
+
+---
+
+## Nouvelles possibilités
+
+- Mettre la sortie du code et le code directement dans le document
+- Puissance de html (site web, recherche, formulaire)
+
+::: {.notes}
+- TODO : préparer et ouvrir mon exemple professionnel de code repliable dans un document HTML.
+- WebAssembly : ouvrir la démonstration Quarto Live liée sur la diapositive suivante.
+- TODO : préparer et ouvrir mon site professionnel pour montrer sa navigation et sa recherche.
+- On peut aussi utiliser des graphiques interactifs, des animations Reveal.js, des extensions, des références croisées, des équations et des bibliographies.
+- Des modèles et une identité visuelle centralisée peuvent harmoniser plusieurs livrables.
+:::
+
+--- 
+### R directement dans le navigateur
+
+TODO démo wasm
+
+# Quarto ou pas Quarto?
+
+## Rapport mensuel de performance
+
+## Un rapport par société mutuelle
+
+## Présentation technique avec code et analyses
+
+## Présentation à la direction, à plusieurs
+
+## Quand utiliser Quarto? {.arbre-decision .nostretch}
+
+![](assets/quand-utiliser-quarto.svg){fig-alt="Quatre questions successives : code ou analyses, mises à jour régulières, plusieurs versions, fonctionnalités Web ou interactivité. Un oui mène à une excellente occasion d’utiliser Quarto; quatre non indiquent que Quarto n’apporte peut-être pas suffisamment de valeur."}
+
+::: {.notes}
+- Heuristique personnelle, pas une règle officielle ni absolue.
+- Le temps nécessaire pour apprendre et adapter un processus peut dépasser les gains pour un besoin simple.
+- L’éditeur visuel facilite la rédaction, mais certains ajustements demandent des connaissances techniques.
+:::
+
+## Quand ne pas utiliser Quarto? {.arbre-decision .nostretch}
+
+![](assets/quand-eviter-quarto.svg){fig-alt="Cinq questions successives : collaboration simultanée, rédacteurs peu à l’aise avec le code, mise en page très précise, document simple et ponctuel, outil actuel déjà efficace. Un oui suggère un autre outil; cinq non indiquent l’absence de contre-indication évidente."}
+
+::: {.notes}
+- Heuristique personnelle, pas une règle officielle ni absolue; un oui n’interdit pas Quarto.
+- La courbe d’apprentissage et les coûts d’adoption dépendent des compétences et du temps de l’équipe.
+- L’éditeur visuel peut aider, mais il ne remplace pas nécessairement une collaboration simultanée; Git permet une révision structurée si l’équipe le maîtrise.
+- Une mise en page très précise et personnalisée peut demander un effort considérable.
+:::
+
+# Conclusion
+
+Voyez-vous un projet où ça pourrait être utile?
+
+# Annexes
+
+## Diffusion chez Promutuel
+
+**Publication · Confidentialité · Accès · Distribution**
+
+::: {.notes}
+- TODO : préciser les options de publication disponibles.
+- TODO : préciser les exigences de confidentialité et la gestion des accès.
+- TODO : préciser comment distribuer les livrables.
+- Ne pas présumer des politiques ou des outils internes.
+:::
+
+## Pour commencer
+
+[Prise en main de Quarto](https://quarto.org/docs/get-started/)
+[Practical Quarto](https://posit-conf-2026.github.io/practical-quarto/)
+
+
+# Bonus
 
 ## {.center .nostretch}
 
@@ -83,149 +355,22 @@ Faits saillants :
   - Génération des travaux et examens en pdf
 :::
 
-# Chez Promutuel
+## Une identité visuelle, plusieurs livrables
 
-TODO : Faiblesses de Quarto
-
-::: {.notes}
-Je sais bien que ce que je viens de montrer, ce n'est pas le cas d'usage le plus évident dans un contexte professionnel.
-Et donc, je vais utiliser le temps qu'il me reste pour montrer plus concrètement les avantages de Quarto dans un travail analytique, et aussi les situations où, à mon avis, ça ne vaut pas la peine de l'utiliser.
-:::
-
-## Plusieurs formats disponibles
-
-★ **Sites web** — sujet à approfondir ensemble
-
-[![](assets/quarto-formats.svg){fig-alt="Schéma des formats disponibles avec Quarto"}](index.qmd)
+**`_brand.yml`** → rapport · présentation · site
 
 ::: {.notes}
-Une première chose que j'adore avec Quarto, c'est qu'on doit apprendre une seule syntaxe pour nous permettre de créer presque tous les formats possibles.
-
-On peut générer : 
-
-- Documents textuels (Word, PDF, html)
-- Présentations (PowerPoint, revealjs)
-- Sites web
-- Tableaux de bord
-- Livres
-
-D'ailleurs, la présentation qu'on regarde en ce moment est un PowerPoint généré par Quarto! Mais si on préférait, on pourrait voir le même contenu dans les autres formats.
-
-**Démo**
+- L'atelier Posit montre comment centraliser couleurs, typographie et logos pour plusieurs sorties compatibles.
+- Exemple et démonstrations : https://posit-conf-2025.github.io/quarto-brand/.
+- Une identité analytique commune chez Promutuel est une possibilité à explorer, pas une configuration officielle existante.
 :::
 
+## Quarto 2 et Quarto Hub
 
-## Axé sur le code
-
-:::: {.columns .fragment}
-
-::: {.column width="50%"}
-### Excel {.center}
-
-![](assets/excel-donnees-et-graphique-tarification-auto.png){width="90%"}
-:::
-
-::: {.column width="50%"}
-### R {.center}
-
-```{r}
-#| echo: false
-tarifs <- data.frame(
-  age = rep(c("16–24", "25–34", "35–54", "55+"), 3),
-  annee = rep(c("2023", "2024", "2025"), each = 4),
-  taux = c(64, 59, 54, 60, 66, 57, 58, 56, 62, 61, 55, 59)
-)
-```
-
-
-```{r}
-#| echo: true
-#| warning: false
-#| message: false
-#| code-overflow: wrap
-#| fig-width: 6
-#| fig-height: 3
-#| fig-alt: "Ratio sinistres sur primes de 2023 à 2025 : les groupes d'âge suivent des trajectoires variables entre 54 et 66 %."
-library(ggplot2)
-
-ggplot(tarifs, aes(x = annee, y = taux, color = age, group = age)) +
-  geom_line(linewidth = 0.4) +
-  geom_point() +
-  labs(x = "Année", y = "Taux de sinistres (%)", color = "Groupe d'âge") +
-  theme_minimal()
-```
-:::
-
-::::
-
+[Projet Quarto 2 ↗](https://github.com/quarto-dev/q2)　·　[Quarto Hub ↗](https://public-preview.quarto-hub.com/)
 
 ::: {.notes}
-Avec Quarto, c'est du code qui génère les différents documents. On obtient donc tous les avantages de la programmation. Pour simplifier, on pourrait dire que c'est comme utiliser R plutôt qu'Excel pour faire un graphique.
+- Consulter les sources officielles avant la présentation : le statut et les fonctionnalités évoluent.
+- Distinguer le projet Quarto 2, ses versions de développement et les expériences de collaboration Quarto Hub.
+- Ne pas présumer de disponibilité organisationnelle ni annoncer une date de sortie.
 :::
-
-## Quels sont les avantages d'utiliser du code?
-
-{{< include includes/reponses-code.html >}}
-
-::: {.notes}
-- Versionage avec Git
-  - Suivi des modifications
-  - Révision par les pairs
-  - Évite le copier-coller
-- Reproductibilité & standardisation
-- Automatisation possible
-- Gratuit et open source
-:::
-
-# Quarto ou pas Quarto?
-
-## Documentation de projet
-
-## Présentation non technique
-
-## Rapports récurrents
-
-## Présentation technique avec du code
-
-## Document confidentiel
-
-
-
-<!-- 
-Autres raisons : 
-
-## Utiliser des données réelles, graphiques, écrire du code.
-
-## Vous avez notre support!!! -->
-
-
-## Options de déploiement
-
-- Posit Connect
-- Confluence
-- Téléchargement
-
-
-# Cas d'utilisation concret
-
-## Quarto est idéal pour...
-
-- Des analyses répétitives
-
-
-
-## Où commencer?
-
-Documentation officielle de Quarto : <https://quarto.org/docs/get-started/hello/rstudio.html>
-
-Apprendre Quarto : https://posit-conf-2025.github.io/quarto-brand/
-
-Practical Quarto : https://posit-conf-2026.github.io/practical-quarto/
-
-Présentations supplémentaires sur Extensions et Cache et Freeze
-
-# Bonus
-
-## Quarto 2 et Quarto Hub à venir
-
-<https://public-preview.quarto-hub.com/>

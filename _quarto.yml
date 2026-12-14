@@ -6,7 +6,11 @@ project:
   type: website
   post-render: scripts/duplicate-title.py
   render:
-    - "*.qmd"
+    - index.qmd
+    - presentation.qmd
+    - demo-webr.qmd
+  resources:
+    - demos/rapports/*.html
 
 website:
   title: "Pourquoi Quarto?"

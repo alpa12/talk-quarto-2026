@@ -85,6 +85,18 @@ def duplicate_pptx(path):
     for rel in list(relationships):
         if rel.get('Type', '').endswith('/notesSlide'):
             relationships.remove(rel)
+    # The placeholder can carry presenter notes even though its visual content
+    # is replaced by a copy of the first title slide.
+    placeholder_relationships = ET.fromstring(members[second_rels][1])
+    used_ids = {rel.get('Id') for rel in relationships}
+    for rel in placeholder_relationships:
+        if rel.get('Type', '').endswith('/notesSlide'):
+            note_rel = copy.deepcopy(rel)
+            number = 1
+            while f'rId{number}' in used_ids:
+                number += 1
+            note_rel.set('Id', f'rId{number}')
+            relationships.append(note_rel)
     first_slide = ET.fromstring(members[first][1])
     second_slide = copy.deepcopy(first_slide)
 

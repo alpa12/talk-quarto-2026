@@ -1,0 +1,21 @@
+---
+title: "R directement dans le navigateur"
+format:
+  live-html:
+    toc: false
+engine: knitr
+---
+
+{{< include ./_extensions/r-wasm/live/_knitr.qmd >}}
+
+Modifiez la valeur de `n` : le graphique se met à jour dans le navigateur.
+
+```{webr}
+#| autorun: true
+#| runbutton: false
+#| fig-width: 7
+#| fig-height: 3.5
+n <- 5
+barplot(c(2, 4, n), names.arg = c("A", "B", "C"),
+        col = "#107895", ylim = c(0, 10))
+```

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 790" role="img">
+<title>Arbre décisionnel Quarto</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#345765"/></marker></defs>
+<g font-family="Arial, sans-serif" fill="#18343e">
+<rect x="35" y="12" width="875" height="105" rx="8" fill="#f3f8f9" stroke="#107895" stroke-width="3"/>
+<text x="472.5" y="57.5" text-anchor="middle" font-size="31">Mon document contient-il du code</text>
+<text x="472.5" y="91.5" text-anchor="middle" font-size="31">ou des résultats d’analyses?</text>
+<path d="M 910 64.5 H 990" stroke="#345765" stroke-width="3" fill="none"/>
+<text x="927" y="55.5" font-size="25" fill="#345765">Oui</text>
+<path d="M 472.5 117 V 150" stroke="#345765" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="484.5" y="139" font-size="25" fill="#345765">Non</text>
+<rect x="35" y="154" width="875" height="105" rx="8" fill="#f3f8f9" stroke="#107895" stroke-width="3"/>
+<text x="472.5" y="216.5" text-anchor="middle" font-size="31">Devra-t-il être mis à jour régulièrement?</text>
+<path d="M 910 206.5 H 990" stroke="#345765" stroke-width="3" fill="none"/>
+<text x="927" y="197.5" font-size="25" fill="#345765">Oui</text>
+<path d="M 472.5 259 V 292" stroke="#345765" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="484.5" y="281" font-size="25" fill="#345765">Non</text>
+<rect x="35" y="296" width="875" height="105" rx="8" fill="#f3f8f9" stroke="#107895" stroke-width="3"/>
+<text x="472.5" y="341.5" text-anchor="middle" font-size="31">Dois-je produire plusieurs versions</text>
+<text x="472.5" y="375.5" text-anchor="middle" font-size="31">du même document?</text>
+<path d="M 910 348.5 H 990" stroke="#345765" stroke-width="3" fill="none"/>
+<text x="927" y="339.5" font-size="25" fill="#345765">Oui</text>
+<path d="M 472.5 401 V 434" stroke="#345765" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="484.5" y="423" font-size="25" fill="#345765">Non</text>
+<rect x="35" y="438" width="875" height="105" rx="8" fill="#f3f8f9" stroke="#107895" stroke-width="3"/>
+<text x="472.5" y="483.5" text-anchor="middle" font-size="31">Ai-je besoin de fonctionnalités Web</text>
+<text x="472.5" y="517.5" text-anchor="middle" font-size="31">ou d’interactivité?</text>
+<path d="M 910 490.5 H 990" stroke="#345765" stroke-width="3" fill="none"/>
+<text x="927" y="481.5" font-size="25" fill="#345765">Oui</text>
+<path d="M 990 64.5 V 490.5 M 990 277.5 H 1017" stroke="#345765" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="1025" y="185.5" width="540" height="184" rx="12" fill="#d8eef1" stroke="#107895" stroke-width="3"/>
+<text x="1295" y="267.0" text-anchor="middle" font-size="34" font-weight="bold">Excellente occasion</text>
+<text x="1295" y="310.0" text-anchor="middle" font-size="34" font-weight="bold">d’utiliser Quarto</text>
+<path d="M 472.5 543 V 574" stroke="#345765" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="484.5" y="568" font-size="25">Non</text>
+<rect x="35" y="578" width="875" height="92" rx="8" fill="#f7f4ec" stroke="#846d3a" stroke-width="3"/>
+<text x="472.5" y="618.5" text-anchor="middle" font-size="29" font-weight="bold">Quarto n’apporte peut-être pas</text>
+<text x="472.5" y="649.5" text-anchor="middle" font-size="29" font-weight="bold">suffisamment de valeur</text>
+</g></svg>

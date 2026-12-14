@@ -1,0 +1,125 @@
+## Pourquoi on ❤️ Quarto {#pourquoi-on-aime-quarto-1 .usfws-quarto}
+
+::::::: {.columns}
+::: {.column width="40%"}
+
+::: {.fragment .fade-in-then-semi-out fragment-index=1}
+![](assets/usfws/icons/code-merge.svg){.icone-usfws fig-alt=""} Combiner texte, graphiques, tableaux et résultats statistiques
+:::
+
+::: {.fragment .fade-in-then-semi-out fragment-index=2}
+![](assets/usfws/icons/copy.svg){.icone-usfws fig-alt=""} Régénérer régulièrement des rapports standardisés
+:::
+
+::: {.fragment .fade-in-then-semi-out fragment-index=3}
+![](assets/usfws/icons/file-export.svg){.icone-usfws fig-alt=""} Produire plusieurs formats d'un même document
+:::
+
+:::
+::: {.column width="60%"}
+
+:::::: {.content-visible when-format="revealjs"}
+::::: {.r-stack}
+:::: {.fragment fragment-index=1}
+::: {.fragment .fade-out fragment-index=2}
+![](assets/usfws/quarto_output1.png){fig-alt="Extrait d'un document Quarto avec du texte, du code, un graphique et une formule mathématique."}
+:::
+::::
+
+:::: {.fragment fragment-index=2}
+::: {.fragment .fade-out fragment-index=3}
+![](assets/usfws/akalura_reports.png){fig-alt="Trois rapports annuels du US Fish and Wildlife Service, présentés selon un modèle commun."}
+:::
+::::
+
+::: {.fragment fragment-index=3}
+![](assets/usfws/multiple_formats.png){fig-alt="Schéma reliant Quarto aux formats HTML, PDF et Word ainsi qu'à Shiny."}
+:::
+:::::
+::::::
+
+::: {.content-visible unless-format="revealjs"}
+![](assets/usfws/akalura_reports.png){fig-alt="Trois rapports annuels du US Fish and Wildlife Service, présentés selon un modèle commun." width="90%"}
+:::
+:::
+:::::::
+
+:::: {.content-visible when-format="revealjs"}
+::: {.credit-usfws}
+Adapté du [US Fish and Wildlife Service](https://usfws.github.io/intro-to-quarto/materials/1-overview/slides.html#/why-we-quarto-1).
+:::
+::::
+
+::: {.notes}
+- Reprendre les réponses de l'audience et les relier aux documents produits avec Quarto.
+- [Clic] Intégrer le texte, les tableaux, les graphiques et les résultats d'une analyse dans un seul rapport.
+- [Clic] Mettre à jour les données, puis régénérer un rapport mensuel ou annuel selon le même modèle.
+- [Clic] Produire des livrables dans différents formats selon les destinataires.
+- Source : US Fish and Wildlife Service, *Introduction to Quarto*.
+:::
+
+## Pourquoi on ❤️ Quarto {#pourquoi-on-aime-quarto-2 .usfws-quarto}
+
+::::::: {.columns}
+::: {.column width="40%"}
+
+::: {.fragment .fade-in-then-semi-out fragment-index=1}
+![](assets/usfws/icons/github.svg){.icone-usfws fig-alt=""} Utiliser la gestion de versions
+:::
+
+::: {.fragment .fade-in-then-semi-out fragment-index=2}
+![](assets/usfws/icons/bolt.svg){.icone-usfws fig-alt=""} ![](assets/usfws/icons/chart-column.svg){.icone-usfws fig-alt=""} Créer des visualisations dynamiques et interactives
+:::
+
+::: {.fragment .fade-in-then-semi-out fragment-index=3}
+![](assets/usfws/icons/car.svg){.icone-usfws fig-alt=""} ![](assets/usfws/icons/house.svg){.icone-usfws fig-alt=""} Générer des rapports pour différents paramètres (année, produit, société mutuelle)
+:::
+
+:::
+::: {.column width="60%"}
+
+:::::: {.content-visible when-format="revealjs"}
+::::: {.r-stack}
+:::: {.fragment fragment-index=1}
+::: {.fragment .fade-out fragment-index=2}
+[![](assets/usfws/octocat.png){fig-alt="Illustration de l'Octocat de GitHub, avec des lunettes de soleil."}](https://github.com/)
+:::
+::::
+
+:::: {.fragment fragment-index=2}
+::: {.fragment .fade-out fragment-index=3}
+```{=html}
+<div class="exemple-interactif-usfws">
+  <iframe data-src="https://quarto-dev.github.io/quarto-gallery/articles/html/html.html#interactivity" title="Exemple Quarto de graphique interactif des températures de New Haven"></iframe>
+  <a href="https://quarto-dev.github.io/quarto-gallery/articles/html/html.html#interactivity" target="_blank" rel="noopener">Ouvrir l'exemple interactif</a>
+</div>
+```
+:::
+::::
+
+::: {.fragment fragment-index=3}
+[![](assets/nouveaux/rapport-nord.png){fig-alt="Rapport fictif généré pour la région Nord, présentant un ratio sinistres sur primes et un graphique."}](demos/rapports/nord.html)
+:::
+:::::
+::::::
+
+::: {.content-visible unless-format="revealjs"}
+![](assets/nouveaux/rapport-nord.png){fig-alt="Rapport fictif généré pour la région Nord." width="90%"}
+
+[Exemple de graphique interactif](https://quarto-dev.github.io/quarto-gallery/articles/html/html.html#interactivity)
+:::
+:::
+:::::::
+
+:::: {.content-visible when-format="revealjs"}
+::: {.credit-usfws}
+Adapté du [US Fish and Wildlife Service](https://usfws.github.io/intro-to-quarto/materials/1-overview/slides.html#/why-we-quarto-1).
+:::
+::::
+
+::: {.notes}
+- [Clic] Avec Git, garder l'historique des changements et faciliter la révision par les pairs; GitHub peut héberger le projet.
+- [Clic] Laisser les destinataires explorer les résultats dans un graphique interactif : https://quarto-dev.github.io/quarto-gallery/articles/html/html.html#interactivity.
+- [Clic] Changer l'année, le produit ou la société mutuelle par un paramètre pour produire des rapports comparables. Ouvrir le rapport fictif Nord; la diapositive suivante permet de comparer les régions.
+- Source : US Fish and Wildlife Service, *Introduction to Quarto*.
+:::
